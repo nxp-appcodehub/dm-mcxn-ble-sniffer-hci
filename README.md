@@ -27,7 +27,7 @@ The **BLE Sniffer application** consists of two tightly integrated software comp
 - The GUI displays real-time sensor data captured via BLE, including voltage and temperature readings, and provides controls for initiating single or continuous conversions.
 
 
-#### Boards: FRDM-MCXN947, MCXW236B-CLICK
+#### Boards: FRDM-MCXN947, FRDM-MCXW23 or MCXW236B-CLICK 
 #### Accessories: NXP_LCD_PAR_S035
 #### Categories: Sensor, Graphics, Wireless Connectivity, RTOS, Tools
 #### Peripherals: Bluetooth, CLOCKS, DISPLAY, GPIO, UART, SENSOR
@@ -53,8 +53,8 @@ The **BLE Sniffer application** consists of two tightly integrated software comp
 - Download Visual Studio Code (target your Operating System) and install it following the installer instruction.<br>
 - Download and install Git v2.39.0 or later (for cloning and running west commands).<br>
 
-### 1.1 MCXW236B Software Environment Overview
-The Software environment for the MCXW236B is VS Code. Please consider also the [Getting started with MCUXpresso for Visual Studio Code](https://www.nxp.com/design/design-center/training/TIP-GETTING-STARTED-WITH-MCUXPRESSO-FOR-VS-CODE) as a starting point for VS Code.
+### 1.1 MCXW23 Software Environment Overview
+The Software environment for the MCXW23 MCU is VS Code. Please consider also the [Getting started with MCUXpresso for Visual Studio Code](https://www.nxp.com/design/design-center/training/TIP-GETTING-STARTED-WITH-MCUXPRESSO-FOR-VS-CODE) as a starting point for VS Code.
 
 The build system uses `cmake` and `gcc` for ARM. For more details, please refer to the [mcuxsdk repository](https://mcuxpresso.nxp.com/mcuxsdk/latest/html/gsd/repo.html).
 
@@ -78,7 +78,7 @@ Flashed with the firmware from this repository in MCUXpresso;<br>
 ![Alt text](images/lcd_par_s035.png)
 
 * [NXP MCXW236 - Click](https://www.mouser.com/ProductDetail/NXP-Semiconductors/MCXW236B-CLICK?qs=4dK74SdgGtwUxWtbAuOcTw%3D%3D)<br>
-Flashed with the SDK example: frdmmcxw23_hci_bb_mcxw23 firmware from the GitHUB SDK package imported from Visual Studio Code<br>
+Flashed with the SDK example: frdmmcxw23_hci_bb_mcxw23 firmware from the GitHUB SDK package imported from Visual Studio Code.<br>
 ![Alt text](images/mcxw23_click.png) 
 
 Below is an overview of the setup using FRDM_MCXN947 and MCXW236 Click Board. <br>
@@ -167,9 +167,8 @@ Below are the steps to run the demo:
 
 
 ## 5. FAQs<a name="step5"></a>
-To check the UART communication between FRDM-MCXN947 (FSCI Host application) and MCXW236B (FSCI BB Application) connect a logic analyzer on the UART RX and TX pins of the mikroe slot and confirm the HCI communication:<br>
+To verify UART communication between the FRDM‑MCXN947 host application and the MCXW236B Click Board (HCI application), connect a logic analyzer to the UART RX and TX pins on the mikroE slot and observe the HCI traffic to confirm proper data exchange.<br>
 
-![logic_uart_trace](images/logic_uart_trace.png)
 ## 6. Support<a name="step6"></a>
 - Reach out to NXP Wireless Community page for more support - [NXP Wireless Community](https://community.nxp.com/t5/Wireless-MCU/bd-p/wireless-connectivity)
 
@@ -210,5 +209,5 @@ Questions regarding the content/correctness of this example can be entered as Is
 ## 7. Release Notes<a name="step7"></a>
 | Version | Description / Update                           | Date                        |
 |:-------:|------------------------------------------------|----------------------------:|
-| 1.0     | Initial release on Application Code Hub        | November 21<sup>th</sup> 2025 |
+| 1.0     | Initial release on Application Code Hub        | December 17<sup>th</sup> 2025 |
 
